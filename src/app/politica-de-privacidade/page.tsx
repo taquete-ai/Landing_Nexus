@@ -100,8 +100,8 @@ export default function PoliticaDePrivacidadePage() {
             <div>
               <dt className="font-mono text-[11px] uppercase tracking-widest text-text-muted">Contato de privacidade</dt>
               <dd className="mt-1 font-body">
-                <a href="mailto:taquetedigital@gmail.com" className="text-accent hover:underline">
-                  taquetedigital@gmail.com
+                <a href="mailto:contato@nexus-lab.pro" className="text-accent hover:underline">
+                  contato@nexus-lab.pro
                 </a>
               </dd>
             </div>
@@ -387,10 +387,10 @@ export default function PoliticaDePrivacidadePage() {
                 </span>
                 <span className="font-display text-lg font-semibold text-text">Taquete — Nexus Labs</span>
                 <a
-                  href="mailto:taquetedigital@gmail.com"
+                  href="mailto:contato@nexus-lab.pro"
                   className="font-body text-accent hover:underline"
                 >
-                  taquetedigital@gmail.com
+                  contato@nexus-lab.pro
                 </a>
               </div>
             </section>
